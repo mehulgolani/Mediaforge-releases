@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "version": "1.1.1",
-  "apk": "https://raw.githubusercontent.com/mehulgolani/Mediaforge-releases/d4625f7af0f2307c21bcdaa0cacfd733d835793c/MediaForge.apk",
-  "size": 21913208,
-  "sha256": "cd9bc7c052aad3fd46abb4681f49ad0d0ae62aa56ea672d37ceea5e15619fb62",
-  "notes": "PDF compress and edit, live aspect-ratio previews, and updates right inside the app."
+  "versionCode": 4,
+  "version": "1.2.0",
+  "apk": "https://raw.githubusercontent.com/mehulgolani/Mediaforge-releases/ca17d25292c9f785d3dc7f014acb89ffdce2ee6c/MediaForge.apk",
+  "size": 21978748,
+  "sha256": "51c9f075b55b06717c997c9242da4f80933274c9af980475b38206f41988f858",
+  "notes": "PDF compression rebuilt, with High, Medium and Low. Hold and drag to move PDF pages. Named video shapes. Videos play before you save them."
 }
