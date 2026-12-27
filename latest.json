@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "version": "1.1.1",
+  "apk": "https://raw.githubusercontent.com/mehulgolani/Mediaforge-releases/d4625f7af0f2307c21bcdaa0cacfd733d835793c/MediaForge.apk",
+  "size": 21913208,
+  "sha256": "cd9bc7c052aad3fd46abb4681f49ad0d0ae62aa56ea672d37ceea5e15619fb62",
+  "notes": "PDF compress and edit, live aspect-ratio previews, and updates right inside the app."
+}
