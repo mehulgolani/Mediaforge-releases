@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "version": "1.2.0",
-  "apk": "https://raw.githubusercontent.com/mehulgolani/Mediaforge-releases/ca17d25292c9f785d3dc7f014acb89ffdce2ee6c/MediaForge.apk",
-  "size": 21978748,
-  "sha256": "51c9f075b55b06717c997c9242da4f80933274c9af980475b38206f41988f858",
-  "notes": "PDF compression rebuilt, with High, Medium and Low. Hold and drag to move PDF pages. Named video shapes. Videos play before you save them."
+  "versionCode": 5,
+  "version": "2.0.0",
+  "apk": "https://raw.githubusercontent.com/mehulgolani/Mediaforge-releases/332f375b4e89adfd801bf03ea81ca865d95a517b/MediaForge.apk",
+  "size": 17758851,
+  "sha256": "2ba46fc4f3ac3f316db12c1bca338516a46c22d97cfe5e5db1cfa81798ad7516",
+  "notes": "All-new design. Pick what you want to do on the Home screen, and each job opens its own simple screen. New dark mode and app icon."
 }
