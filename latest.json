@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "version": "2.0.0",
-  "apk": "https://raw.githubusercontent.com/mehulgolani/Mediaforge-releases/332f375b4e89adfd801bf03ea81ca865d95a517b/MediaForge.apk",
+  "versionCode": 6,
+  "version": "2.0.1",
+  "apk": "https://raw.githubusercontent.com/mehulgolani/Mediaforge-releases/9893514dfc3adb85103c2298cffb30caa9734e11/MediaForge.apk",
   "size": 17758851,
-  "sha256": "2ba46fc4f3ac3f316db12c1bca338516a46c22d97cfe5e5db1cfa81798ad7516",
-  "notes": "All-new design. Pick what you want to do on the Home screen, and each job opens its own simple screen. New dark mode and app icon."
+  "sha256": "5a9fa9e999cc254fd420491ebd169577aec9aa6e0c218b6cbace455a40f13317",
+  "notes": "Adds a credit line to the Home screen, and update downloads are more patient on slow connections."
 }
