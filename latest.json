@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "version": "2.0.1",
-  "apk": "https://raw.githubusercontent.com/mehulgolani/Mediaforge-releases/9893514dfc3adb85103c2298cffb30caa9734e11/MediaForge.apk",
-  "size": 17758851,
-  "sha256": "5a9fa9e999cc254fd420491ebd169577aec9aa6e0c218b6cbace455a40f13317",
-  "notes": "Adds a credit line to the Home screen, and update downloads are more patient on slow connections."
+  "versionCode": 7,
+  "version": "2.0.2",
+  "apk": "https://raw.githubusercontent.com/mehulgolani/Mediaforge-releases/4c226f8af3fed36fca9b0aebf7a7707464a36d77/MediaForge.apk",
+  "size": 17775263,
+  "sha256": "acd52340d6f7c6627414a23d4d6eb4ee96269e2b0ed47c918d0abfae98b16f2f",
+  "notes": "Much more stable: no more stuck or blank screens, saving is safer, WhatsApp videos stay under their limit, and work goes on with the screen off."
 }
